@@ -175,6 +175,8 @@
     .to(loader, { opacity: 0, duration: 0.5, ease: 'power2.inOut' }, '+=0.25')
     .fromTo('[data-hero-media]', { scale: 1.08 }, { scale: 1, duration: 1.8 }, '<')
     .to('[data-hero-in]', { y: 0, opacity: 1, duration: 0.9, stagger: 0.08 }, '-=1.5')
+    .fromTo('[data-hero-route] path', { strokeDashoffset: 460 }, { strokeDashoffset: 0, duration: 1.4, ease: 'power2.inOut' }, '-=0.9')
+    .fromTo('[data-hero-route] circle', { scale: 0, transformOrigin: '50% 50%' }, { scale: 1, duration: 0.4, ease: 'power2.out' }, '-=0.3')
     .add(() => loader.remove());
 
   // Hero au scroll
